@@ -22,7 +22,7 @@ Ce projet démontre une maîtrise de la modélisation relationnelle et du langag
 
 ---
 
-## 🏗️ Architecture de la Base de Données
+## Architecture de la Base de Données
 Le schéma est normalisé en **3NF (Troisième Forme Normale)** pour éviter toute redondance et assurer une cohérence maximale.
 
 ### 🧩 Les 3 Pôles Majeurs :
